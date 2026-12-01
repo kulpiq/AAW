@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experience Cracow — food, history or nightlife in Cracow | Educational demo</title>
+  <meta name="description" content="Pick food, history or nightlife and get a ready-made day in Cracow. Educational demo project — the enquiry form does not send any data.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <!-- Spotkanie 3: tutaj trafi skrypt CMP (Cookiebot), a zaraz po nim fragment GTM. GA4 tylko przez GTM. -->
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NGVK6Z6G');</script>
+  <!-- End Google Tag Manager -->
+</head>
+<body>
+  <!-- Spotkanie 3: tutaj trafi <noscript> GTM -->
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NGVK6Z6G"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="Experience Cracow — back to top">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span>Experience Cracow</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#oferta">Experiences</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <p class="demo-badge">Educational demo project</p>
+        <h1 id="hero-title">Experience Cracow your&nbsp;way</h1>
+        <p class="hero-lead">Pick food, history or nightlife — we turn it into a ready-made day in the city, so you don’t have to plan a thing.</p>
+        <a class="btn btn-primary" id="cta-hero" data-cta-location="hero" data-cta-text="Plan my experience" href="#lead-form">Plan my experience</a>
+        <p class="hero-why">Why Cracow? A walkable old town, centuries of stories in every courtyard and a food and bar scene that stays busy long after dark.</p>
+      </div>
+    </section>
+
+    <section class="experiences" id="oferta" aria-labelledby="oferta-title">
+      <div class="wrap">
+        <h2 id="oferta-title">Choose your experience</h2>
+        <p class="section-lead">Three themes, one city. Each experience is planned around what you actually enjoy.</p>
+
+        <div class="lines">
+          <article class="line line-food" aria-labelledby="food-title">
+            <div class="line-stripe" aria-hidden="true"></div>
+            <h3 id="food-title">Food &amp; Taste</h3>
+            <p class="line-for">For food lovers who want to taste the city like locals do.</p>
+            <ul class="stops">
+              <li>Pierogi and traditional Polish dishes</li>
+              <li>Zapiekanka on Kazimierz</li>
+              <li>Obwarzanek, Cracow’s braided bread ring</li>
+              <li>Tasting of local specialities</li>
+            </ul>
+            <a class="btn btn-line" id="cta-oferta-food" data-cta-location="oferta" data-package="food" data-cta-text="Choose this experience" href="#lead-form">Choose this experience<span class="visually-hidden">: Food &amp; Taste</span></a>
+          </article>
+
+          <article class="line line-history" aria-labelledby="history-title">
+            <div class="line-stripe" aria-hidden="true"></div>
+            <h3 id="history-title">History &amp; Culture</h3>
+            <p class="line-for">For curious minds who like the story behind the place.</p>
+            <ul class="stops">
+              <li>Old Town and the Main Market Square</li>
+              <li>Wawel Hill</li>
+              <li>Kazimierz, the old Jewish quarter</li>
+              <li>Podgórze across the river</li>
+            </ul>
+            <a class="btn btn-line" id="cta-oferta-history" data-cta-location="oferta" data-package="history" data-cta-text="Choose this experience" href="#lead-form">Choose this experience<span class="visually-hidden">: History &amp; Culture</span></a>
+          </article>
+
+          <article class="line line-fun" aria-labelledby="fun-title">
+            <div class="line-stripe" aria-hidden="true"></div>
+            <h3 id="fun-title">Fun &amp; Nightlife</h3>
+            <p class="line-for">For friends and couples looking for a good night out.</p>
+            <ul class="stops">
+              <li>Bars of Kazimierz</li>
+              <li>Old Town cellar pubs</li>
+              <li>Clubs with a local crowd</li>
+            </ul>
+            <a class="btn btn-line" id="cta-oferta-fun" data-cta-location="oferta" data-package="fun" data-cta-text="Choose this experience" href="#lead-form">Choose this experience<span class="visually-hidden">: Fun &amp; Nightlife</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="wrap how-grid">
+        <div>
+          <h2 id="how-title">How it works</h2>
+          <ol class="steps">
+            <li><strong>Pick a theme.</strong> Food, history or nightlife.</li>
+            <li><strong>Send an enquiry.</strong> Choose a date and leave your e-mail.</li>
+            <li><strong>Get a proposal.</strong> You decide later — the enquiry is free and non-binding.</li>
+          </ol>
+        </div>
+        <div class="faq">
+          <h3>Questions before you start</h3>
+          <details>
+            <summary>Can’t I just plan it myself?</summary>
+            <p>You can — but it takes hours of comparing lists. Sending an enquiry is free and non-binding: you get a proposal first and decide later.</p>
+          </details>
+          <details>
+            <summary>Does sending the form cost anything?</summary>
+            <p>No. On this demo page nothing is sent at all.</p>
+          </details>
+          <details>
+            <summary>Is Experience Cracow a real company?</summary>
+            <p>No. This is an educational project created for a university web analytics course.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan" id="plan" aria-labelledby="plan-title">
+      <div class="wrap plan-inner">
+        <div class="plan-intro">
+          <h2 id="plan-title">Plan my experience</h2>
+          <p>Tell us which experience you like and when you’re coming. We’ll get back to you with a proposal.</p>
+          <p class="note">Demo form: please use made-up data, e.g. <span class="nowrap">test@example.com</span>. Nothing is sent.</p>
+        </div>
+
+        <!-- Pola bez atrybutu name i bez action: wartości nie trafiają do żadnego żądania ani do adresu URL, nawet gdyby JS się nie załadował. -->
+        <form class="lead-form" id="lead-form" method="post" novalidate>
+          <div class="field">
+            <label for="field-package">Experience <span class="req">(required)</span></label>
+            <select id="field-package" required aria-describedby="error-package">
+              <option value="">Choose an experience</option>
+              <option value="food">Food &amp; Taste</option>
+              <option value="history">History &amp; Culture</option>
+              <option value="fun">Fun &amp; Nightlife</option>
+            </select>
+            <p class="error" id="error-package" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="field-date">Preferred date <span class="req">(required)</span></label>
+            <input type="date" id="field-date" required aria-describedby="error-date">
+            <p class="error" id="error-date" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="field-email">E-mail <span class="req">(required)</span></label>
+            <input type="email" id="field-email" required autocomplete="email" inputmode="email" placeholder="test@example.com" aria-describedby="error-email">
+            <p class="error" id="error-email" hidden></p>
+          </div>
+
+          <button class="btn btn-primary" id="lead-submit" type="submit">Plan my experience</button>
+
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">Experience Cracow</p>
+        <p>Themed days in Cracow: food, history and nightlife.</p>
+        <p>E-mail: <a href="mailto:hello@example.com">hello@example.com</a> (fictional)</p>
+        <p>Instagram and Facebook profiles are not set up — this brand is fictional.</p>
+      </div>
+      <div>
+        <p class="footer-heading">About this page</p>
+        <p>This is an educational demo created for the Web Application Analytics course at AGH University of Krakow. The offer and the brand are fictional and the form does not send any data.</p>
+        <p>With your consent, this page uses Google Tag Manager, Google Analytics 4 and Microsoft Clarity (analytics) and Meta Pixel (marketing). Without consent these tools are not loaded.</p>
+        <p><button class="link-button" id="cookie-settings" type="button">Cookie settings</button></p>
+        <p class="footer-small" id="cookie-settings-note" role="status" aria-live="polite"></p>
+        <p class="footer-small">Image sources: see <a href="assets/CREDITS.md">assets/CREDITS.md</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
